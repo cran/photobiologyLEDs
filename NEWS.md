@@ -4,6 +4,16 @@ editor_options:
     wrap: sentence
 ---
 
+# photobiologyLEDs 0.5.3
+
+-   Update documentation for better CRAN compliance.
+-   Move spectra for multichannel LED arrays from `leds.mspct` to a new
+object `led_arrays.mspct`.
+-   Add data for a second custom-assembled 120W, 12-channel LED array.
+-   Rebuild all data objects with 'photobiology' (== 0.14.0), using less
+aggressive wavelength thinning: size of objects has increased and spectral
+features are better preserved.
+
 # photobiologyLEDs 0.5.2
 
 -   Rebuild all data objects with 'photobiology' (== 0.11.0).
